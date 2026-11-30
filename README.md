@@ -1,6 +1,7 @@
 # SFCC Manifold
 
 [![GitHub](https://img.shields.io/badge/GitHub-taurgis%2FSFCC--Manifold-blue?logo=github)](https://github.com/taurgis/SFCC-Manifold)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/taurgis)
 
 VS Code extension that visualizes Salesforce B2C Commerce (Demandware) **pipeline XML** as an interactive graph.
 
@@ -93,3 +94,9 @@ Prereqs: Node.js (LTS recommended).
 - Deep-link from a graph node to an exact XML location in the source.
 - Smarter cross‑pipeline reference resolution (beyond `Pipeline-StartNode` conventions).
 - Automated tests against `pipeline_examples/` fixtures.
+
+## Support
+
+If this project is useful to you, you can buy me a coffee.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/taurgis)
